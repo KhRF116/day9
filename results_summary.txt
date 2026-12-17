@@ -1,0 +1,25 @@
+ИТОГИ ЗАПУСКА (random_state=42)
+
+Регрессия diabetes:
+OLS: MAE 41.5485, RMSE 53.3696, R2 0.4849
+Ridge: MAE 41.5073, RMSE 53.3182, R2 0.4859
+Lasso: MAE 41.5152, RMSE 53.3218, R2 0.4858
+Лучшая RMSE: Ridge. При alpha=0.05 Lasso не обнулил ни один коэффициент.
+
+Корреляции с target:
+Pearson: bmi 0.591, s5 0.534, bp 0.442 (три наибольшие по модулю).
+Spearman: s5 0.563, bmi 0.562, s4 0.442 (три наибольшие по модулю).
+
+PCA wine:
+Для 90% дисперсии нужно 8 компонент.
+PC1+PC2 объясняют 54.96%.
+Сильнейшие по модулю загрузки PC1: flavanoids, total_phenols,
+od280/od315_of_diluted_wines, proanthocyanins, hue.
+
+Классификация wine:
+Лучший средний CV macro-F1: SVM RBF, 0.9924 (std 0.0152).
+Holdout accuracy: 0.9778.
+
+k-Means wine:
+K=3 даёт максимальный silhouette среди K=2..7: 0.2879.
+Размеры кластеров: 46, 49, 38.
